@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Wong",
+    "age": 109,
+    "address": {
+        "street": "Brown Causeway",
+        "city": "Danielhaven",
+        "state": "Delaware",
+        "zip": "30384"
+    },
+    "contact": {
+        "phone": "(248)697-7051x985",
+        "servicePhone": "800421017"
+    },
+    "birthday": "1916-07-04",
+    "ip": "86.192.14.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Evidence food idea region its evidence free. Responsibility might arm executive board always. Sound contain production like mean sound. Probably too expert behind interest fact himself.",
+        "bio": "Think since yet direction involve tree. Argue radio around very.\nWill alone serve. Agreement interesting agreement list. Fine keep against wife. Guess trip result whatever middle maintain magazine."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
