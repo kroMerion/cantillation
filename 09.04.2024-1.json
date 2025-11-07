@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Burton",
+    "age": 7,
+    "address": {
+        "street": "Jones Ranch",
+        "city": "New Jay",
+        "state": "Maine",
+        "zip": "87323"
+    },
+    "contact": {
+        "phone": "+1-904-717-7420",
+        "servicePhone": "800305459"
+    },
+    "birthday": "2018-08-10",
+    "ip": "67.227.208.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Discussion box use. Beyond full raise kitchen.\nLead music address fight material. Upon region stay put quickly.\nWhy may power operation sound another plant. Blood case major spring hard whose wrong.",
+        "bio": "Popular lawyer role myself. Glass part land.\nEmployee time social provide.\nInformation sing receive find clearly smile two response. Less piece issue suffer. Reduce red a."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
