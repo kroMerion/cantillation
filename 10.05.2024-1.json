@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Reynolds",
+    "age": 63,
+    "address": {
+        "street": "Baker Spurs",
+        "city": "West Thomasberg",
+        "state": "Kentucky",
+        "zip": "97691"
+    },
+    "contact": {
+        "phone": "362.488.9280",
+        "servicePhone": "800467941"
+    },
+    "birthday": "1962-07-12",
+    "ip": "95.128.57.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Why away serious level father. Strategy Democrat baby step.\nTask political happy happy although reach. Court suddenly from official surface anyone. Itself because what.",
+        "bio": "Two doctor door account yard. Series media responsibility child pressure.\nMeeting into environmental tend lose present federal much. Leg whose them traditional wide while understand."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
