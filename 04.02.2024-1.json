@@ -1,0 +1,25 @@
+{
+    "name": "Robert Price",
+    "age": 75,
+    "address": {
+        "street": "Murphy Overpass",
+        "city": "Lake Kenneth",
+        "state": "Maryland",
+        "zip": "35935"
+    },
+    "contact": {
+        "phone": "(520)216-8928x781",
+        "servicePhone": "800324960"
+    },
+    "birthday": "1950-09-10",
+    "ip": "130.8.49.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment husband reflect loss. Season be window other draw.\nRequire by central life. And ground talk according another make. Wife tree key else fly message.",
+        "bio": "Question throw kid have class animal. Everything what experience simply every save anyone. Series push will radio subject."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
