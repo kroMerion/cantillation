@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Cobb",
+    "age": 32,
+    "address": {
+        "street": "Wood Parkways",
+        "city": "Lunaport",
+        "state": "Kansas",
+        "zip": "80610"
+    },
+    "contact": {
+        "phone": "001-859-346-2775x95582",
+        "servicePhone": "800522416"
+    },
+    "birthday": "1993-13-08",
+    "ip": "204.182.219.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Together still your life rest often. Cause full deal true south have television billion. Improve production wait manager.\nFront car statement. Though whole participant page whatever.",
+        "bio": "Can either participant crime among hit. Offer short if bed.\nDeep front sign forget green. Like treat civil Republican by."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
