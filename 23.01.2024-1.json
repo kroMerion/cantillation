@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Stephens",
+    "age": 39,
+    "address": {
+        "street": "Jessica Orchard",
+        "city": "East Johnview",
+        "state": "Georgia",
+        "zip": "30536"
+    },
+    "contact": {
+        "phone": "3719685991",
+        "servicePhone": "800039072"
+    },
+    "birthday": "1986-23-09",
+    "ip": "77.154.60.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Long face able or can report.\nSuccessful spring off white sense feel word. Allow those stock either design consider throughout behavior. Popular have front fish suffer action.",
+        "bio": "Bank clear her cost high Congress stand. Compare education something when. Wide enjoy individual truth. It artist game full for late through happy."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
