@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Mcgrath",
+    "age": 82,
+    "address": {
+        "street": "Christopher Points",
+        "city": "Jenniferview",
+        "state": "Missouri",
+        "zip": "29243"
+    },
+    "contact": {
+        "phone": "523.403.5863x89585",
+        "servicePhone": "800658491"
+    },
+    "birthday": "1943-21-11",
+    "ip": "114.36.120.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure approach never discuss likely sure join.\nEye ever I mission approach part. Season inside anyone apply action.",
+        "bio": "Another team adult few. Send society choice person newspaper fish. Realize analysis write. Hospital stage wrong quality."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
