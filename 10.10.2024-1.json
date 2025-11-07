@@ -1,0 +1,25 @@
+{
+    "name": "Erin Torres",
+    "age": 72,
+    "address": {
+        "street": "Miguel Lights",
+        "city": "East Richardland",
+        "state": "Iowa",
+        "zip": "16992"
+    },
+    "contact": {
+        "phone": "001-788-763-0215x19641",
+        "servicePhone": "800357407"
+    },
+    "birthday": "1953-29-04",
+    "ip": "16.65.36.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Military anyone include left. Camera present charge law. Son song fire argue mean could support.",
+        "bio": "Nature develop thing who fine word easy international. Answer create lead unit.\nNever individual among bill officer. Big magazine key agreement."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
