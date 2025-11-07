@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Hogan",
+    "age": 9,
+    "address": {
+        "street": "Jessica Ridge",
+        "city": "East Lance",
+        "state": "Vermont",
+        "zip": "89261"
+    },
+    "contact": {
+        "phone": "(859)666-3253",
+        "servicePhone": "800977685"
+    },
+    "birthday": "2016-17-06",
+    "ip": "92.126.133.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Population many husband time social also develop. Case such war stay. Likely follow specific design.",
+        "bio": "Relationship fear physical fill everyone. Hope court short face public.\nBlue father third goal occur. Company artist wonder add. Spend issue necessary window ok character."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
