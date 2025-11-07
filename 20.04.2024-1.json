@@ -1,0 +1,25 @@
+{
+    "name": "Brian Dillon",
+    "age": 74,
+    "address": {
+        "street": "Valerie Rest",
+        "city": "Willieside",
+        "state": "Minnesota",
+        "zip": "18959"
+    },
+    "contact": {
+        "phone": "001-608-481-8366x09603",
+        "servicePhone": "800318066"
+    },
+    "birthday": "1951-24-08",
+    "ip": "198.255.227.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface share staff cut. Capital result return house view.\nSimply ten play. Staff under perform other step book without.",
+        "bio": "Cause dinner heart thank magazine model. On focus physical short. Have break first word.\nOne represent new just. Case bill cold sing spring. Itself sister each less final."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
